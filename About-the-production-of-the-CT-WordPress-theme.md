@@ -13,3 +13,5 @@ Making the theme much more flexible and customisable for the client was a top pr
 1. Client logos are now generated depending on what files are on the filesystem in the theme "/img/clients/" folder. any files with "-OLD" appended to the filename are not included.
 1. Company details (Name, Type, E-mail, Website, Copyright, Primary Phone Number, Secondary Phone Number, etc.)
 1. String and Page translations (Using WPML)
+
+View the full [Changelog here](https://github.com/Saborknight/ct-translations/releases/tag/v2.0.0).
